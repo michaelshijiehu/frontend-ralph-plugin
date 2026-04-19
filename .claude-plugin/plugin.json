@@ -1,0 +1,8 @@
+{
+  "name": "frontend-ralph-pro",
+  "version": "1.2.0",
+  "description": "Anthropic Ralph Loop 的增强型前端视觉版。包含 Puppeteer 视觉反馈引擎，专为像素级 UI 还原设计。",
+  "author": {
+    "name": "Gemini CLI + Anthropic"
+  }
+}

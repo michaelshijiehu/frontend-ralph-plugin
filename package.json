@@ -1,0 +1,14 @@
+{
+  "name": "frontend-ralph-plugin",
+  "version": "1.2.0",
+  "description": "基于视觉感知的增强型前端 Ralph Loop 插件",
+  "main": "index.js",
+  "scripts": {
+    "harness": "node harness/visual_eye.js"
+  },
+  "dependencies": {
+    "puppeteer": "^22.0.0",
+    "pixelmatch": "^5.3.0",
+    "pngjs": "^7.0.0"
+  }
+}
